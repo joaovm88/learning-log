@@ -17,7 +17,11 @@ O objetivo deste repositório é manter uma cadência diária de estudo aplicado
 ## Índice de Estudos
 
 <!-- STUDIES_INDEX_START -->
-_Nenhum estudo publicado ainda. O primeiro estudo será adicionado via Pull Request._
+Total de estudos publicados: **1**
+
+| Data | Categoria | Estudo |
+| :--- | :--- | :--- |
+| `2026-12-22` | LLM | [Google Gemini Helium: eficiência de tokens, contexto longo e subagentes paralelos](estudos/2026/12/2026-12-22-gemini-helium.md) |
 <!-- STUDIES_INDEX_END -->
 
 ---
