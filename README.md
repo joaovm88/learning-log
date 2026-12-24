@@ -17,10 +17,11 @@ O objetivo deste repositório é manter uma cadência diária de estudo aplicado
 ## Índice de Estudos
 
 <!-- STUDIES_INDEX_START -->
-Total de estudos publicados: **2**
+Total de estudos publicados: **3**
 
 | Data | Categoria | Estudo |
 | :--- | :--- | :--- |
+| `2026-12-24` | LLM | [Moonshot Kimi K3.2 Flash: 1M de contexto a US$ 0,30/1M e o paradoxo da verbosidade](estudos/2026/12/2026-12-24-kimi-k3-2-flash.md) |
 | `2026-12-23` | LLM | [Claude Opus 5.6 e Sonnet 5.6: thinking obrigatório, 1M de contexto e Claude 3D Builds](estudos/2026/12/2026-12-23-claude-opus-sonnet-5-6.md) |
 | `2026-12-22` | LLM | [Google Gemini Helium: eficiência de tokens, contexto longo e subagentes paralelos](estudos/2026/12/2026-12-22-gemini-helium.md) |
 <!-- STUDIES_INDEX_END -->
